@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["id", "donorId", "centerId", "status", "esgImpact"],
+  "properties": {
+    "id": { "type": "string" },
+    "donorId": { "type": "string" },
+    "centerId": { "type": "string" },
+    "status": { "type": "string", "enum": ["RECEBIDA"] },
+    "esgImpact": { "type": "string" }
+  }
+}
