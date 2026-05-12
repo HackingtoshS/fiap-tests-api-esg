@@ -19,7 +19,6 @@ public final class TestServer {
 
         server = new MockWebServer();
         server.setDispatcher(new Dispatcher() {
-            @NotNull
             @Override
             public MockResponse dispatch(RecordedRequest request) {
                 String method = request.getMethod();
